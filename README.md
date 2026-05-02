@@ -59,15 +59,15 @@ This application is ideal for travel groups, roommates, and teams managing share
 
 MultiCurrency_project/
 
-├── backend/
-│   ├── config/
-│   ├── controllers/
-│   ├── middleware/
-│   ├── models/
-│   ├── server.js
-│   └── .env
+├── backend/  
+│   ├── config/  
+│   ├── controllers/  
+│   ├── middleware/  
+│   ├── models/  
+│   ├── server.js  
+│   └── .env  
 
-├── client/
+├── client/  
 
 ---
 
@@ -75,8 +75,8 @@ MultiCurrency_project/
 
 ### 1. Clone the Repository
 
-git clone https://github.com/your-username/multi-currency-expense-splitter.git  
-cd multi-currency-expense-splitter  
+git clone https://github.com/pujitha244/Multi-Currency-Expense-Splitter.git  
+cd Multi-Currency-Expense-Splitter  
 
 ---
 
@@ -85,7 +85,7 @@ cd multi-currency-expense-splitter
 cd backend  
 npm install  
 
-Create a .env file:
+Create a `.env` file:
 
 MONGO_URI=your_mongodb_url  
 JWT_SECRET=your_secret_key  
@@ -143,6 +143,19 @@ APIs are tested using Thunder Client (VS Code Extension).
 
 ---
 
+## 🎥 Demo Videos
+
+📌 Full Project Demo  
+👉 https://drive.google.com/file/d/1fUUpNWyS4qQCt5MwAkK9hGYVJ2HTxYmr/preview  
+
+📌 Frontend Demo  
+👉 https://drive.google.com/file/d/1eFEhrQMgiMWr5iKHwtHuGPLsnv7GsoSj/preview  
+
+📌 Backend Demo  
+👉 https://drive.google.com/file/d/1fQoLOH5B_yrpCcJ8OPP_A5CgV1Ulq9VM/preview  
+
+---
+
 ## 📸 Screenshots
 
 - Dashboard  
@@ -177,8 +190,8 @@ This project is for educational purposes.
 
 ## 👨‍💻 Author
 
-Your Name  
-GitHub: https://github.com/your-username  
+Pujitha  
+GitHub: https://github.com/pujitha244  
 
 ---
 
