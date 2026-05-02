@@ -1,0 +1,49 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html, body { 
+    height: 100%; 
+    margin: 0; 
+    box-sizing: border-box;
+    @apply antialiased font-sans bg-white text-app-text;
+  }
+  #root {
+    height: 100%;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+  }
+  * { box-sizing: border-box; }
+
+  /* Force light theme on all inputs */
+  input, select, textarea {
+    @apply bg-white text-app-text border-gray-200 placeholder-gray-400 !important;
+  }
+  
+  input:focus, select:focus, textarea:focus { 
+    @apply ring-2 ring-app-primary/20 border-app-primary outline-none !important;
+  }
+}
+
+@layer utilities {
+  .fade-in { animation: fadeIn 0.4s ease-out; }
+  .slide-up { animation: slideUp 0.5s ease-out; }
+  .card-shadow { box-shadow: 0 4px 20px -2px rgba(0,0,0,0.05); }
+  .glass { background: rgba(255, 255, 255, 0.8); backdrop-filter: blur(8px); }
+  .btn-gradient { @apply bg-gradient-to-r from-app-primary to-app-secondary text-white hover:opacity-90 transition-all; }
+}
+
+@keyframes fadeIn { from{opacity:0} to{opacity:1} }
+@keyframes slideUp { from{opacity:0;transform:translateY(15px)} to{opacity:1;transform:translateY(0)} }
+@keyframes toastIn { from{opacity:0;transform:translateY(-10px)} to{opacity:1;transform:translateY(0)} }
+
+/* Custom Scrollbar */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #e2e8f0; border-radius: 10px; }
+::-webkit-scrollbar-thumb:hover { background: #cbd5e1; }
+
